@@ -1,3 +1,5 @@
+# wavvie: new Spotify releases from every artist you follow
+
 <p align="center">
   <img src="docs/media/banner.png" width="800" alt="wavvie: new music from the artists you follow, saved to a private Spotify playlist">
 </p>
@@ -10,7 +12,9 @@
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-F7C873?style=flat-square&labelColor=163338"></a>
 </p>
 
-**wavvie checks every artist you follow on Spotify for new releases and saves the songs to a private playlist.** No algorithm picks for you: one button looks at everything released since your last check, and wavvie remembers where it left off.
+**wavvie checks every artist you follow on Spotify for new releases and saves the songs to a private playlist.** Think Release Radar, but only artists you follow, and no algorithm picks for you. One button looks at everything released since your last check, and wavvie remembers where it left off.
+
+You need Spotify Premium and a Spotify developer app of your own (free, set up once; the first run walks you through it).
 
 <p align="center">
   <img src="docs/media/check.gif" alt="Pressing Check: wavvie checks 248 followed artists while a wave fills, then lists the 9 new songs it saved to a playlist named after the dates">
